@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pkl
+data/raw_data.csv
