@@ -129,7 +129,7 @@ Daily Schedule:
                          updates best_models.json automatically
 After 7 days of real data collection, the system automatically switches from simulated to real data for model training.
 
-📈 Future Improvements
+Future Improvements
 
  Add Bangladesh public holidays to Prophet model
  Integrate OpenWeatherMap API for rainfall as a feature
@@ -139,11 +139,11 @@ After 7 days of real data collection, the system automatically switches from sim
  Expand to 54 routes (within free API limit)
  Add VIP movement alerts
 
-👤 Author
+Author
 Mahdeen Mannaf
 Targeting Data Science, ML, and Full Stack AI Engineering roles
 
-📄 Data Sources
+Data Sources
 
 Route data: DHUTS (Dhaka Urban Transport Network Development Study)
 Real-time traffic: TomTom Routing API
